@@ -1,6 +1,6 @@
-# JK17 Solutions
+# JK17 Solutions, LLC
 
-A responsive static website for JK17 Solutions.
+A responsive static website for JK17 Solutions, LLC.
 
 ## Preview locally
 
